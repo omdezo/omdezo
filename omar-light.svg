@@ -3,9 +3,9 @@
 circle{fill:#1f2328;animation:m 11s calc(var(--d) + var(--o,0s)) infinite both}
 @keyframes m{
 0%,30%{transform:none;fill:#1f2328;animation-timing-function:cubic-bezier(.5,0,.8,.4)}
-37%{transform:translate(var(--u),var(--v));fill:#e8450f;animation-timing-function:cubic-bezier(.1,.7,.2,1)}
+37%{transform:translate(var(--u),var(--v));fill:#7a4ae0;animation-timing-function:cubic-bezier(.1,.7,.2,1)}
 46%,78%{transform:translate(var(--x),var(--y));fill:#1f2328;animation-timing-function:cubic-bezier(.5,0,.8,.4)}
-85%{transform:translate(var(--u),var(--v));fill:#e8450f;animation-timing-function:cubic-bezier(.1,.7,.2,1)}
+85%{transform:translate(var(--u),var(--v));fill:#7a4ae0;animation-timing-function:cubic-bezier(.1,.7,.2,1)}
 94%,100%{transform:none;fill:#1f2328}}
 @media (prefers-reduced-motion:reduce){circle{animation:none}}
 </style>
