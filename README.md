@@ -11,4 +11,7 @@ Full stack and AI. TypeScript, Go, PostgreSQL. Muscat, Oman.
 
 [omaralkindi.com](https://omaralkindi.com) &nbsp;·&nbsp; [email](mailto:omaraflah9988@gmail.com)
 
-<img src="stack.svg" alt="A violet pixel cat builds a tower out of Docker, Postgres, Go, TypeScript and React" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="system-dark.svg">
+  <img src="system-light.svg" alt="One request enters Go, fans out to React, TypeScript, Postgres, Docker and Python in parallel, then joins back into one" width="100%">
+</picture>
